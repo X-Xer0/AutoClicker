@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#89b4fa"/>
+      <stop offset="100%" stop-color="#cba6f7"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e2e"/>
+      <stop offset="100%" stop-color="#11111b"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a6e3a1"/>
+      <stop offset="100%" stop-color="#94e2d5"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer glowing rounded rect -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bgGrad)"/>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#181825"/>
+  
+  <!-- Mouse body -->
+  <path d="M44 32 C44 24 52 18 64 18 C76 18 84 24 84 32 L84 80 C84 94 74 104 64 104 C54 104 44 94 44 80 Z" fill="url(#bodyGrad)" stroke="#45475a" stroke-width="2"/>
+  
+  <!-- Mouse buttons divider -->
+  <path d="M64 18 L64 52" stroke="#89b4fa" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M44 52 L84 52" stroke="#45475a" stroke-width="2"/>
+  
+  <!-- Scroll Wheel -->
+  <rect x="61" y="28" width="6" height="14" rx="3" fill="#a6e3a1"/>
+  
+  <!-- Lightning bolt / Speed click symbol -->
+  <path d="M78 68 L64 86 L69 86 L58 108 L76 88 L70 88 Z" fill="url(#boltGrad)" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.5))"/>
+</svg>

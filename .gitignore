@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary sockets and locks
+*.sock
+*.lock
+/tmp/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
