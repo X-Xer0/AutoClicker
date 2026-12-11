@@ -1,16 +1,9 @@
-# Virtual environments
-.venv/
-venv/
-ENV/
+# Rust build output
+/target/
 
-# Python cache
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Temporary sockets and locks
+# Temporary sockets
 *.sock
-*.lock
+!Cargo.lock
 /tmp/
 
 # OS artifacts
