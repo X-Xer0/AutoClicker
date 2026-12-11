@@ -75,7 +75,7 @@ if [ -f "$WINDOW_RULES" ]; then
     echo "✅ Added Hyprland window rules to: $WINDOW_RULES"
 fi
 
-# 6. JaKooLit Dotfiles REDACTED-VERSION Keybinding Setup (SUPER + ALT + 1)
+# 6. User keybinding setup (SUPER + ALT + 1)
 if [ -f "$USER_KEYBINDS" ]; then
     # Clean previous older keybind entries if needed
     sed -i '/hypr-autoclicker/d' "$USER_KEYBINDS"
